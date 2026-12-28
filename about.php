@@ -22,20 +22,6 @@ require __DIR__ . '/includes/header.php';
               <div class="about-avatar">
                 <div class="about-avatar-inner"><?= icon('user') ?></div>
               </div>
-              <div class="about-stats">
-                <div class="about-stat">
-                  <div class="num" data-count="4">4+</div>
-                  <div class="lbl"><?= e(t('about.stats.projects')) ?></div>
-                </div>
-                <div class="about-stat">
-                  <div class="num" data-count="8">8</div>
-                  <div class="lbl"><?= e(t('about.stats.skills')) ?></div>
-                </div>
-                <div class="about-stat">
-                  <div class="num" data-count="3">3+</div>
-                  <div class="lbl"><?= e(t('about.stats.years')) ?></div>
-                </div>
-              </div>
             </div>
           </div>
 

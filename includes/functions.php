@@ -128,10 +128,6 @@ function get_certs(): array {
     global $CERTS; return $CERTS;
 }
 
-function get_skills(): array {
-    global $SKILLS; return $SKILLS;
-}
-
 function get_experience(): array {
     global $EXPERIENCE; return $EXPERIENCE;
 }

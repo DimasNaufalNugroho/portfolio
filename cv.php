@@ -10,7 +10,6 @@ $projects   = get_projects();
 $experience = get_experience();
 $education  = get_education();
 $certs      = get_certs();
-$skills     = get_skills();
 $year       = date('Y');
 ?>
 <!DOCTYPE html>
@@ -152,20 +151,6 @@ $year       = date('Y');
               </div>
               <div class="cv-item-org"><?= e($major) ?></div>
               <p class="cv-item-org" style="margin-top:4px"><?= e($desc) ?></p>
-            </div>
-          <?php endforeach; ?>
-        </section>
-
-        <section class="cv-section">
-          <h2 class="cv-h"><?= e(t('skills.title')) ?></h2>
-          <?php foreach ($skills as $key => $cat): ?>
-            <div class="skill-group">
-              <h5><?= e(t($cat['titleKey'])) ?></h5>
-              <div class="skill-chips">
-                <?php foreach ($cat['items'] as $item): ?>
-                  <span class="chip"><?= e($item[0]) ?></span>
-                <?php endforeach; ?>
-              </div>
             </div>
           <?php endforeach; ?>
         </section>

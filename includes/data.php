@@ -96,35 +96,52 @@ $PROJECTS = [
 ];
 
 $CERTS = [
-    ['id' => 'cert1', 'name' => 'Web Penetration Testing Fundamentals', 'issuer' => 'Online Security Platform',     'year' => '2025', 'category' => 'Cybersecurity', 'credentialId' => 'WPT-2025-XXXX', 'credentialUrl' => '#', 'colorClass' => 'c1', 'icon' => 'award'],
-    ['id' => 'cert2', 'name' => 'MikroTik Network Configuration',        'issuer' => 'MikroTik Training Center',         'year' => '2025', 'category' => 'Networking',   'credentialId' => 'MTCNA-2025-XXXX','credentialUrl' => '#', 'colorClass' => 'c2', 'icon' => 'award'],
-    ['id' => 'cert3', 'name' => 'Web Development Bootcamp',              'issuer' => 'Programming Course Provider',      'year' => '2024', 'category' => 'Development',  'credentialId' => 'WB-2024-XXXX',  'credentialUrl' => '#', 'colorClass' => 'c3', 'icon' => 'award'],
-    ['id' => 'cert4', 'name' => 'OWASP Top 10 Security Essentials',      'issuer' => 'Security Education Platform',      'year' => '2024', 'category' => 'Cybersecurity', 'credentialId' => 'OWASP-2024-XXXX','credentialUrl' => '#', 'colorClass' => 'c4', 'icon' => 'award'],
-    ['id' => 'cert5', 'name' => 'IoT & Embedded Systems',                'issuer' => 'Academic / Training',               'year' => '2024', 'category' => 'IoT',          'credentialId' => 'IOT-2024-XXXX',  'credentialUrl' => '#', 'colorClass' => 'c2', 'icon' => 'award'],
-    ['id' => 'cert6', 'name' => '【Additional certificate — to be added】', 'issuer' => '【Issuer】',                        'year' => '—',    'category' => 'Other',        'credentialId' => '—',              'credentialUrl' => '#', 'colorClass' => 'c1', 'icon' => 'award'],
-];
-
-/**
- * Skill categories. Each item: [name, level 0-100].
- * Levels are editable estimates — adjust to reflect true proficiency.
- */
-$SKILLS = [
-    'c1' => ['titleKey' => 'skills.cat1', 'subKey' => 'skills.cat1sub', 'icon' => 'shield', 'items' => [
-        ['Web Penetration Testing', 80], ['Vulnerability Assessment', 78], ['OWASP Top 10', 82],
-        ['Threat Modeling', 70], ['OWASP ZAP', 75],
-    ]],
-    'c2' => ['titleKey' => 'skills.cat2', 'subKey' => 'skills.cat2sub', 'icon' => 'network', 'items' => [
-        ['MikroTik Configuration', 85], ['Firewall', 80], ['Routing & VLAN', 78],
-        ['DHCP & OSPF', 72], ['Network Troubleshooting', 76],
-    ]],
-    'c3' => ['titleKey' => 'skills.cat3', 'subKey' => 'skills.cat3sub', 'icon' => 'code', 'items' => [
-        ['HTML & CSS', 88], ['JavaScript', 80], ['PHP & MySQL', 78],
-        ['Python', 75], ['Java & REST API', 70],
-    ]],
-    'c4' => ['titleKey' => 'skills.cat4', 'subKey' => 'skills.cat4sub', 'icon' => 'tools', 'items' => [
-        ['Kali Linux', 82], ['Git & GitHub', 84], ['Visual Studio Code', 90],
-        ['Postman & Figma', 74], ['Microsoft Office', 86],
-    ]],
+    ['id' => 'cert1', 
+            'name' => 'Cisco Networking Academy',        
+            'issuer' => 'Netacad',         
+            'year' => '2024', 'category' => 'Networking',   
+            'credentialId' => '8052f57d-797f-41fc-a030-60d9e1cfea81',
+            'credentialUrl' => 'https://www.netacad.com/certificates/?issuanceId=8052f57d-797f-41fc-a030-60d9e1cfea81', 
+            'colorClass' => 'c2', 
+            'image' => 'image/certificate/CCNA.jpg',
+            'icon' => 'award'],
+    ['id' => 'cert2', 
+            'name' => 'Certificate in Networking Security Associate ',        
+            'issuer' => 'CertNexus',         
+            'year' => '2026', 'category' => 'Cybersecurity',   
+            'credentialId' => '198581890',
+            'credentialUrl' => 'https://certifications.certnexus.com/4d816ab4-e805-409f-8440-81bd87c11b0e#acc.0bDZK4vk', 
+            'colorClass' => 'c2', 
+            'image' => 'image/certificate/CNSA.jpg',
+            'icon' => 'award'],
+    ['id' => 'cert3', 
+            'name' => 'Blue Team Fundamentals',  
+            'issuer' => 'CyberWarfareLabs',     
+            'year' => '2026', 
+            'category' => 'Cybersecurity', 
+            'credentialId' => 'BTF-6b1b9b3c2addb03ed56ec76f', 
+            'credentialUrl' => 'https://labs.cyberwarfare.live/credential/achievement/6b1b9b3c2addb03ed56ec76f', 
+            'colorClass' => 'c1', 
+            'image' => 'image/certificate/BTF.jpg',
+            'icon' => 'award'],
+    ['id' => 'cert4', 
+            'name' => 'Cyber Security Analyst',        
+            'issuer' => 'CyberWarfareLabs',         
+            'year' => '2026', 'category' => 'Cybersecurity',   
+            'credentialId' => 'C3SA-6b1ba48c2addb03ed56ecf37',
+            'credentialUrl' => 'https://labs.cyberwarfare.live/credential/achievement/6b1ba48c2addb03ed56ecf37', 
+            'colorClass' => 'c2', 
+            'image' => 'image/certificate/C3SA.jpg',
+            'icon' => 'award'],
+    ['id' => 'cert5', 
+            'name' => 'Project Integration Methodology of Excellence',        
+            'issuer' => 'CertNexus',         
+            'year' => '2026', 'category' => 'Project Integration',   
+            'credentialId' => '198581931',
+            'credentialUrl' => 'https://certifications.certnexus.com/a65dd9ff-3dc4-4c74-81d2-2f970e2e40f0#acc.1ILtT3F7', 
+            'colorClass' => 'c2', 
+            'image' => 'image/certificate/PRIME.jpg',
+            'icon' => 'award'],
 ];
 
 /**
@@ -132,9 +149,9 @@ $SKILLS = [
  */
 $EXPERIENCE = [
     [
-        'period' => '【Period — to be filled】',
+        'period' => '【August - October 2025】',
         'role'   => 'Network & Infrastructure Intern',
-        'org'    => '【Company / Organization — to be filled】',
+        'org'    => '【Institut Seni Budaya Indonesia Bandung】',
         'bullets'=> [
             'Configured and maintained MikroTik routers including firewall rules, VLAN segmentation, and DHCP pools.',
             'Implemented dynamic routing with OSPF and performed network troubleshooting for connectivity issues.',
@@ -142,28 +159,7 @@ $EXPERIENCE = [
         ],
         'tags' => ['MikroTik', 'Winbox', 'OSPF', 'VLAN', 'Firewall'],
     ],
-    [
-        'period' => '【Period — to be filled】',
-        'role'   => 'Cybersecurity Project Contributor',
-        'org'    => 'Independent / Academic Project',
-        'bullets'=> [
-            'Conducted website security analysis following the PTES methodology from information gathering through reporting.',
-            'Identified and documented vulnerabilities mapped to the OWASP Top 10 with CVSS scoring.',
-            'Produced actionable remediation recommendations for stakeholders and developers.',
-        ],
-        'tags' => ['Kali Linux', 'OWASP ZAP', 'PTES', 'CVSS'],
-    ],
-    [
-        'period' => '【Period — to be filled】',
-        'role'   => 'IoT Project Developer',
-        'org'    => 'Academic Team Project — GreenPath',
-        'bullets'=> [
-            'Developed a line-following plant-watering robot integrating ESP32, Arduino UNO, and RFID.',
-            'Built a Flutter mobile app communicating with the robot over Bluetooth.',
-            'Designed the sensor integration logic for ultrasonic obstacle detection and automated watering.',
-        ],
-        'tags' => ['ESP32', 'Arduino', 'Flutter', 'RFID'],
-    ],
+    
 ];
 
 /**
@@ -171,17 +167,17 @@ $EXPERIENCE = [
  */
 $EDUCATION = [
     [
-        'period' => '【Start — End year】',
-        'name'   => '【Institution Name】',
-        'major'  => 'Informatics / Computer Engineering',
-        'desc'   => 'Formal education focused on software development, computer systems, networking, and information security fundamentals, with hands-on coursework in programming and system analysis.',
+        'period' => '【2020 — 2022】',
+        'name'   => '【SMK TI Pembangunan】',
+        'major'  => 'software Engineering',
+        'desc'   => 'Vocational education with a primary focus on web application development and database management. It also establishes a strong foundation in programming logic, object-oriented programming (OOP), UI/UX design, and software project management through various practical projects aligned with industry standards.',
         'icon'   => 'grad',
     ],
     [
-        'period' => null, // uses t('edu.item2.period')
-        'name'   => null, // uses t('edu.item2.name')
-        'major'  => null, // uses t('edu.item2.major')
-        'desc'   => null, // uses t('edu.item2.desc')
-        'icon'   => 'book',
+        'period' => '【2022 — 2026】',  // uses t('edu.item2.period')
+        'name'   => '【Universitas Teknologi Bandung】', // uses t('edu.item2.name')
+        'major'  => 'informatics engineering', // uses t('edu.item2.major')
+        'desc'   => 'An education focused on the analysis, design, and development of information technology solutions, incorporating fundamentals such as algorithms, data structures, and software programming to design and build applications or web-based systems that are functional, efficient, and aligned with industry requirements.', // uses t('edu.item2.desc')
+        'icon'   => 'grad',
     ],
 ];

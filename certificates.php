@@ -24,6 +24,7 @@ foreach ($certs as $c) {
         'credentialUrl' => $c['credentialUrl'],
         'colorClass'    => $c['colorClass'],
         'iconHtml'      => icon('award'),
+        'image'         => !empty($c['image'])? asset($c['image']): '',
         'issuerLabel'   => t('cert.issuer'),
         'yearLabel'     => t('cert.year'),
         'idLabel'       => t('cert.id'),
@@ -44,11 +45,15 @@ foreach ($certs as $c) {
         <div class="cert-grid" id="certGrid">
           <?php foreach ($certs as $c): ?>
             <div class="cert-card reveal" data-cert="<?= e($c['id']) ?>" tabindex="0" role="button" aria-label="<?= e($c['name']) ?>">
-              <div class="cert-thumb <?= e($c['colorClass']) ?>">
-                <?= icon($c['icon']) ?>
-                <span class="cert-verify-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
-                </span>
+              <div class="cert-thumb">
+                  <?php if (!empty($c['image'])): ?>
+                      <img
+                          src="<?= e(asset($c['image'])) ?>"
+                          alt="<?= e($c['name']) ?>"
+                          loading="lazy">
+                  <?php else: ?>
+                      <?= icon($c['icon']) ?>
+                  <?php endif; ?>
               </div>
               <div class="cert-body">
                 <span class="cat"><?= e($c['category']) ?></span>

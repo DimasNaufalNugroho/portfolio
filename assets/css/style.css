@@ -650,3 +650,51 @@
     .featured-teaser { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     @media (max-width: 760px) { .featured-teaser { grid-template-columns: 1fr; } }
     .view-all { text-align: center; margin-top: 40px; }
+
+    /* Certificate Thumbnail */
+.cert-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Certificate Modal Image */
+.cert-modal-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    background: var(--bg-elevated);
+}
+
+.cert-modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+}
+.cert-modal-image {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    padding: 12px;
+}
+
+.cert-modal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}

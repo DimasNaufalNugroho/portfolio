@@ -24,7 +24,7 @@ $experience = get_experience();
               <span class="timeline-dot"></span>
               <div class="timeline-card">
                 <div class="timeline-period">
-                  <?= icon('calendar') ?>
+                  
                   <span><?= e($item['period']) ?></span>
                 </div>
                 <h3><?= e($item['role']) ?></h3>

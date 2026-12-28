@@ -6,14 +6,14 @@
 
 $SITE = [
     'name'          => 'Dimas Naufal Nugroho',
-    'shortName'     => 'Dimas Naufal',
+    'shortName'     => 'Dimas',
     'role'          => 'Cybersecurity Enthusiast & Technology Developer',
     'tagline'       => 'Cybersecurity & Dev',
-    'email'         => 'hello@dimasnaufal.dev',
+    'email'         => 'dimasnn03@gmail.com',
     'location'      => 'Indonesia',
-    'locationNote'  => 'Indonesia — Remote friendly',
-    'url'           => 'https://dimasnaufal.dev/',
-    'logoMark'      => 'DN',
+    'locationNote'  => 'Indonesia — Bandung',
+    'url'           => 'https://dimasporto.vercel.app',
+    'logoMark'      => 'D~  ',
     // Default Open Graph / SEO image (replace with a real 1200x630 image when available)
     'ogImage'       => 'https://dimasnaufal.dev/og-image.png',
 ];
@@ -25,7 +25,6 @@ $SITE = [
 $NAV = [
     ['key' => 'home',         'label' => 'Home',         'href' => 'index.php'],
     ['key' => 'about',        'label' => 'About',        'href' => 'about.php'],
-    ['key' => 'skills',       'label' => 'Skills',       'href' => 'skills.php'],
     ['key' => 'projects',     'label' => 'Projects',     'href' => 'projects.php'],
     ['key' => 'experience',   'label' => 'Experience',   'href' => 'experience.php'],
     ['key' => 'education',    'label' => 'Education',    'href' => 'education.php'],
@@ -38,8 +37,8 @@ $NAV = [
  * Replace the # placeholders with real profile URLs.
  */
 $SOCIALS = [
-    ['name' => 'GitHub',    'href' => 'https://github.com/',         'icon' => 'github'],
-    ['name' => 'LinkedIn',  'href' => 'https://www.linkedin.com/',   'icon' => 'linkedin'],
-    ['name' => 'Instagram', 'href' => 'https://www.instagram.com/',  'icon' => 'instagram'],
-    ['name' => 'Email',     'href' => 'mailto:hello@dimasnaufal.dev', 'icon' => 'mail'],
+    ['name' => 'GitHub',    'href' => 'https://github.com/DimasNaufalNugroho',                  'icon' => 'github'],
+    ['name' => 'LinkedIn',  'href' => 'https://www.linkedin.com/in/dimas-naufal-nugroho',       'icon' => 'linkedin'],
+    ['name' => 'Instagram', 'href' => 'https://www.instagram.com/dimasnaufalnugroho/',          'icon' => 'instagram'],
+    ['name' => 'Email',     'href' => 'mailto:dimasnn03@gmail.com',                             'icon' => 'mail'],
 ];

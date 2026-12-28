@@ -65,11 +65,11 @@ function errmsg(string $key, array $errors): string { return isset($errors[$key]
               </div>
               <div class="contact-item">
                 <span class="ico"><?= icon('linkedin') ?></span>
-                <div><div class="lbl">LinkedIn</div><div class="val">/in/dimas-naufal</div></div>
+                <div><div class="lbl">LinkedIn</div><div class="val">dimas-naufal-nugroho</div></div>
               </div>
               <div class="contact-item">
                 <span class="ico"><?= icon('github') ?></span>
-                <div><div class="lbl">GitHub</div><div class="val">@dimasnaufal</div></div>
+                <div><div class="lbl">GitHub</div><div class="val">DimasNaufalNugroho</div></div>
               </div>
               <div class="contact-item">
                 <span class="ico"><?= icon('pin') ?></span>

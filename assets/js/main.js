@@ -231,8 +231,22 @@
       var verify = c.credentialUrl && c.credentialUrl !== '#'
         ? '<a href="' + c.credentialUrl + '" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>' + c.viewLabel + '</a>'
         : '<button class="btn btn-ghost btn-sm" data-cert-unavailable>' + c.verifyLabel + '</button>';
-      $('#certModalBody').innerHTML =
-          '<div class="cert-modal-image ' + c.colorClass + '">' + c.iconHtml + '</div>'
+      var certificateImage = c.image
+    ? `
+        <div class="cert-modal-image">
+            <img
+                src="${c.image}"
+                alt="${c.name}"
+                onerror="this.style.display='none'; this.parentElement.innerHTML='<p>Certificate image not found</p>';"
+            >
+        </div>
+      `
+    : `
+        <div class="cert-modal-image ${c.colorClass}">
+            ${c.iconHtml}
+        </div>
+      `;
+        $('#certModalBody').innerHTML = certificateImage
         + '<span class="modal-cat">' + c.category + '</span>'
         + '<h2 id="certModalTitle">' + c.name + '</h2>'
         + '<div class="cert-meta">'
