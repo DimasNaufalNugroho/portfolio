@@ -10,10 +10,10 @@
 
 $PROJECTS = [
     [
-        'id'            => 'ptes-analysis',
+        'id'            => 'VulnTrack',
         'category'      => 'cybersecurity',
-        'categoryLabel' => 'Cybersecurity',
-        'title'         => 'Website Security Analysis Using PTES',
+        'categoryLabel' => 'Web Development / Cybersecurity',
+        'title'         => 'Web Application Vulnerability Management Platform',
         'desc'          => 'A structured website security assessment performed following the Penetration Testing Execution Standard (PTES), covering information gathering, threat modeling, vulnerability analysis, exploitation, and reporting.',
         'tech'          => ['Kali Linux', 'OWASP ZAP', 'CVSS', 'PTES', 'Web Security Tools'],
         'challenge'     => 'Mapping a broad attack surface into a reproducible, methodology-driven workflow while avoiding noise from false positives.',
@@ -25,10 +25,11 @@ $PROJECTS = [
             'Controlled exploitation',
             'Executive + technical report',
         ],
-        'demoUrl'   => '#',
-        'githubUrl' => '#',
-        'colorClass'=> 'c1',
-        'icon'      => 'shield',
+        'demoUrl'       => 'https://vulntrackporto.vercel.app/.',
+        'githubUrl'     => 'https://github.com/DimasNaufalNugroho/VulnTrack.git',
+        'colorClass'    => 'image',
+        'image'         => 'assets/image/project/vulntrack.png',
+        'icon'          => 'shield',
     ],
     [
         'id'            => 'greenpath',

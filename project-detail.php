@@ -38,7 +38,11 @@ require __DIR__ . '/includes/header.php';
           <div class="project-detail-main reveal">
             <div class="project-thumb <?= e($project['colorClass']) ?>">
               <span class="project-cat-badge"><?= e($project['categoryLabel']) ?></span>
-              <?= icon($project['icon']) ?>
+              <?php if (!empty($project['image'])): ?>
+                  <img src="<?= e($project['image']) ?>" alt="<?= e($project['title']) ?>" class="project-thumb-img">
+              <?php elseif (!empty($project['icon'])): ?>
+                  <?= icon($project['icon']) ?>
+              <?php endif; ?>
             </div>
             <h1><?= e($project['title']) ?></h1>
             <p class="lead"><?= e($project['desc']) ?></p>

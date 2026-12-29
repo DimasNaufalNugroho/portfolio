@@ -698,3 +698,31 @@
     object-fit: contain;
     display: block;
 }
+
+.project-thumb {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-thumb-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.project-card:hover .project-thumb-img {
+    transform: scale(1.05);
+}
+
+.project-cat-badge {
+    position: absolute;
+    z-index: 2; /* Memastikan badge kategori tetap berada di atas foto */
+}
+
+.project-detail .project-thumb {
+    height: auto;
+    max-height: 450px;
+}
