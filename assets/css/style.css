@@ -726,3 +726,25 @@
     height: auto;
     max-height: 450px;
 }
+
+.cv-avatar {
+  width: 84px;
+  height: 112px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #38BDF8, #8B5CF6);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.cv-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}

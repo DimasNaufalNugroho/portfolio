@@ -37,7 +37,18 @@ $year       = date('Y');
     .toolbar .btn svg { width:16px; height:16px; }
     .cv { max-width:820px; margin:28px auto; background:var(--card); padding:48px 52px; box-shadow:0 10px 40px rgba(15,23,42,0.08); border-radius:6px; }
     .cv-header { display:flex; align-items:center; gap:24px; padding-bottom:24px; border-bottom:2px solid var(--ink); margin-bottom:28px; }
-    .cv-avatar { width:88px; height:88px; border-radius:50%; background:linear-gradient(135deg,#38BDF8,#8B5CF6); display:grid; place-items:center; color:#fff; font-weight:800; font-size:1.8rem; flex-shrink:0; }
+.cv-avatar {
+  width: 84px;
+  height: 112px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #38BDF8, #8B5CF6);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.8rem;
+  flex-shrink: 0;}    
     .cv-name { font-size:1.7rem; font-weight:800; letter-spacing:-0.02em; }
     .cv-role { color:var(--accent); font-weight:600; font-size:0.98rem; margin-top:2px; }
     .cv-contact { display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:10px; font-size:0.82rem; color:var(--muted); }
@@ -82,18 +93,28 @@ $year       = date('Y');
 
   <div class="cv">
     <header class="cv-header">
-      <div class="cv-avatar"><?= e($SITE['logoMark']) ?></div>
-      <div style="flex:1">
-        <h1 class="cv-name"><?= e($SITE['name']) ?></h1>
-        <div class="cv-role"><?= e($SITE['role']) ?></div>
-        <div class="cv-contact">
-          <span>📧 <?= e($SITE['email']) ?></span>
-          <span>🔗 /in/dimas-naufal</span>
-          <span>🐙 @dimasnaufal</span>
-          <span>📍 <?= e($SITE['location']) ?></span>
-        </div>
-      </div>
-    </header>
+  <div class="cv-avatar">
+    <img 
+      src="<?= e($SITE['avatar'] ?? 'assets/image/pasfoto/profile.png') ?>" 
+      alt="Foto <?= e($SITE['name']) ?>"
+      style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;">
+  </div>
+  
+  <div style="flex:1">
+  <div class="cv-info">
+    <h1 class="cv-name"><?= e($SITE['name']) ?></h1>
+    <div class="cv-contact-line">
+      Bandung, Indonesia | +62 856-6917-0076 | <?= e($SITE['email']) ?>
+    </div>
+    <div class="cv-linkedin-line">
+      LinkedIn: <a href="https://linkedin.com" target="_blank">Dimas Naufal Nugroho</a>
+    </div>
+    <div class="cv-porto-line">
+      Portofolio: <a href="https://dimasporto.vercel.app" target="_blank">dimasporto.vercel.app</a>
+    </div>
+  </div>
+</header>
+
 
     <p class="cv-summary"><?= e(t('hero.desc')) ?></p>
 

@@ -82,8 +82,12 @@ $featured = array_slice(get_projects(), 0, 2);
           <?php foreach ($featured as $p): ?>
             <article class="project-card reveal">
               <div class="project-thumb <?= e($p['colorClass']) ?>">
-                <span class="project-cat-badge"><?= e($p['categoryLabel']) ?></span>
-                <?= icon($p['icon']) ?>
+                  <span class="project-cat-badge"><?= e($p['categoryLabel']) ?></span>
+                  <?php if (!empty($p['image'])): ?>
+                      <img src="<?= e($p['image']) ?>" alt="<?= e($p['title']) ?>" class="project-thumb-img" loading="lazy">
+                  <?php elseif (!empty($p['icon'])): ?>
+                      <?= icon($p['icon']) ?>
+                  <?php endif; ?>
               </div>
               <div class="project-body">
                 <h3><?= e($p['title']) ?></h3>
