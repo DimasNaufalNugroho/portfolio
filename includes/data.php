@@ -147,7 +147,7 @@ $EXPERIENCE = [
  */
 $EDUCATION = [
     [
-        'period' => '【2020 — 2022】',
+        'period' => '【2019 — 2022】',
         'name'   => '【SMK TI Pembangunan】',
         'major'  => 'software Engineering',
         'desc'   => 'Vocational education with a primary focus on web application development and database management. It also establishes a strong foundation in programming logic, object-oriented programming (OOP), UI/UX design, and software project management through various practical projects aligned with industry standards.',

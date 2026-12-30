@@ -38,8 +38,8 @@ $year       = date('Y');
     .cv { max-width:820px; margin:28px auto; background:var(--card); padding:48px 52px; box-shadow:0 10px 40px rgba(15,23,42,0.08); border-radius:6px; }
     .cv-header { display:flex; align-items:center; gap:24px; padding-bottom:24px; border-bottom:2px solid var(--ink); margin-bottom:28px; }
 .cv-avatar {
-  width: 84px;
-  height: 112px;
+  width: 120px;
+  height: 150px;
   border-radius: 8px;
   overflow: hidden;
   background: linear-gradient(135deg, #38BDF8, #8B5CF6);
@@ -72,8 +72,84 @@ $year       = date('Y');
     .cv-meta { font-size:0.82rem; color:var(--muted); }
     .cv-meta div { margin-bottom:4px; }
     .cv-meta strong { color:var(--ink); }
-    @media (max-width:640px){ .cv{padding:28px 22px;margin:16px;} .cv-grid{grid-template-columns:1fr;gap:20px;} .cv-header{flex-direction:column;text-align:center;align-items:center;} .cv-contact{justify-content:center;} }
-    @media print{ .toolbar{display:none;} body{background:#fff;} .cv{box-shadow:none;margin:0;max-width:100%;border-radius:0;padding:0;} .cv-header{border-bottom:2px solid #000;} a{color:#000 !important;text-decoration:none;} }
+        @media (max-width:640px){
+      .cv { padding:28px 22px; margin:16px; }
+      .cv-grid { grid-template-columns:1fr; gap:20px; }
+      .cv-header { flex-direction:column; text-align:center; align-items:center; }
+    }
+
+    /* Pengaturan Rapi Saat Cetak / Save as PDF */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      html, body {
+        width: 210mm;
+        height: auto !important;
+        background: #ffffff !important;
+        font-size: 13px;
+        line-height: 1.45;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .cv {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 8mm 10mm !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+      }
+      .cv-header {
+        display: flex !important;
+        padding-bottom: 12px;
+        margin-bottom: 12px;
+        border-bottom: 2px solid #000;
+        break-inside: avoid;
+      }
+      .cv-avatar {
+        width: 90px;
+        height: 120px;
+      }
+      .cv-name { font-size: 1.55rem; }
+      .cv-contact-line, .cv-linkedin-line, .cv-porto-line, .cv-github-line { font-size: 0.83rem; }
+      .cv-summary {
+        font-size: 0.88rem;
+        margin-bottom: 14px;
+        break-inside: avoid;
+      }
+      /* Ubah Grid ke Flex saat Print agar kolom kiri & kanan menyatu dari atas */
+      .cv-grid {
+        display: flex !important;
+        align-items: flex-start;
+        gap: 24px;
+      }
+      .cv-grid > div:first-child {
+        flex: 1.4;
+      }
+      .cv-grid > div:last-child {
+        flex: 1;
+      }
+      .cv-section {
+        margin-bottom: 14px;
+      }
+      .cv-h { font-size: 0.78rem; margin-bottom: 8px; padding-bottom: 4px; }
+      .cv-item {
+        margin-bottom: 10px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .cv-item-title { font-size: 0.92rem; }
+      .cv-item-org { font-size: 0.84rem; }
+      .cv-item-period { font-size: 0.75rem; }
+      .cv-item ul li { font-size: 0.83rem; margin-bottom: 2px; }
+      .cv-meta { font-size: 0.83rem; }
+      a { color: #0284C7 !important; text-decoration: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -93,28 +169,30 @@ $year       = date('Y');
 
   <div class="cv">
     <header class="cv-header">
-  <div class="cv-avatar">
-    <img 
-      src="<?= e($SITE['avatar'] ?? 'assets/image/pasfoto/profile.png') ?>" 
-      alt="Foto <?= e($SITE['name']) ?>"
-      style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;">
-  </div>
-  
-  <div style="flex:1">
-  <div class="cv-info">
-    <h1 class="cv-name"><?= e($SITE['name']) ?></h1>
-    <div class="cv-contact-line">
-      Bandung, Indonesia | +62 856-6917-0076 | <?= e($SITE['email']) ?>
-    </div>
-    <div class="cv-linkedin-line">
-      LinkedIn: <a href="https://linkedin.com" target="_blank">Dimas Naufal Nugroho</a>
-    </div>
-    <div class="cv-porto-line">
-      Portofolio: <a href="https://dimasporto.vercel.app" target="_blank">dimasporto.vercel.app</a>
-    </div>
-  </div>
-</header>
+      <div class="cv-avatar">
+        <img 
+          src="<?= e($SITE['avatar'] ?? 'assets/image/pasfoto/profile.png') ?>" 
+          alt="Foto <?= e($SITE['name']) ?>"
+          style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;">
+      </div>
+      
+      <div class="cv-info">
+        <h1 class="cv-name"><?= e($SITE['name']) ?></h1>
+        <div class="cv-contact-line">
+          Bandung, Indonesia | +62 856-6917-0076 | <?= e($SITE['email']) ?>
+        </div>
+        <div class="cv-linkedin-line">
+          LinkedIn: <a href="https://linkedin.com" target="_blank">Dimas Naufal Nugroho</a>
+        </div>
+        <div class="cv-github-line">
+          Github: <a href="https://github.com/DimasNaufalNugroho" target="_blank">DimasNaufalNugroho</a>
+        </div>
+        <div class="cv-porto-line">
+          Portofolio: <a href="https://dimasporto.vercel.app" target="_blank">dimasporto.vercel.app</a>
+        </div>
 
+      </div>
+    </header>
 
     <p class="cv-summary"><?= e(t('hero.desc')) ?></p>
 
